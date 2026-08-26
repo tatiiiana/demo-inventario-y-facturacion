@@ -9,14 +9,9 @@
     "esModuleInterop": true,
     "module": "esnext",
     "moduleResolution": "bundler",
-    "scripts": {
-  "dev": "next dev",
-  "build": "next build",
-  "start": "next start",
-  "lint": "eslint . --ignore-pattern .next"
-},
     "resolveJsonModule": true,
     "isolatedModules": true,
+    "types": ["node"],
     "jsx": "react-jsx",
     "incremental": true,
     "plugins": [
@@ -28,7 +23,6 @@
       "@/*": ["./*"]
     }
   },
-  "types": ["node"],
   "include": [
     "next-env.d.ts",
     "**/*.ts",
