@@ -5,12 +5,12 @@
   "engines": {
     "node": ">=22.13.0"
   },
-  "scripts": {
-    "dev": "vinext dev",
-    "build": "vinext build",
-    "start": "vinext start",
-    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
-  },
+ "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start",
+  "lint": "eslint . --ignore-pattern .next"
+}
   "dependencies": {
     "next": "16.2.6",
     "react": "19.2.6",
