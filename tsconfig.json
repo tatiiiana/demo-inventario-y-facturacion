@@ -9,7 +9,12 @@
     "esModuleInterop": true,
     "module": "esnext",
     "moduleResolution": "bundler",
-    "types": ["node", "@cloudflare/workers-types"],
+    "scripts": {
+  "dev": "next dev",
+  "build": "next build",
+  "start": "next start",
+  "lint": "eslint . --ignore-pattern .next"
+},
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "react-jsx",
@@ -23,6 +28,7 @@
       "@/*": ["./*"]
     }
   },
+  "types": ["node"],
   "include": [
     "next-env.d.ts",
     "**/*.ts",
